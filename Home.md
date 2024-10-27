@@ -14,7 +14,7 @@ So you can now easily install this Python easy web dev framework using pip
 **A simple usage example**
 ***
 Python code
-```
+```Python
 
 from py4html import *
 
