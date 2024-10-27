@@ -14,8 +14,9 @@ So you can now easily install this Python easy web dev framework using pip
 **A simple usage example**
 ***
 Python code
+```
 
-`from py4html import *
+from py4html import *
 
 heading("sreehari and his sruthi",1)
 
@@ -48,7 +49,7 @@ unordered_list("Gujarath","Rajasthan","Haryana")
 
 division_ends()
 
-`
+```
 **Web Page Generated**
 
 ![one](https://github.com/user-attachments/assets/5d95dece-bda5-4873-b2f4-4d6de407d480)
